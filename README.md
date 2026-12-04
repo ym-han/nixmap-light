@@ -2,7 +2,8 @@
 
 A local Chrome and Edge extension that gives [NixMap](https://vimjoyer.com/nixmap/) a light palette.
 
-Vibe-coded.
+> [!WARNING]
+> Vibe-coded.
 
 ## Install
 
