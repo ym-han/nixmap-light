@@ -2,7 +2,7 @@
 
 A local Chrome and Edge extension that gives [NixMap](https://vimjoyer.com/nixmap/) a light palette with a white lesson sidebar.
 
-Vibe-coded with Codex.
+Vibe-coded.
 
 ## Install
 
