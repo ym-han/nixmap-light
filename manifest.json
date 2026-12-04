@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "NixMap Light",
+  "version": "1.0.0",
+  "description": "Applies a light color palette to Vimjoyer's NixMap.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://vimjoyer.com/nixmap",
+        "https://vimjoyer.com/nixmap/*"
+      ],
+      "css": ["light.css"],
+      "run_at": "document_start"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+/* Rotate hues after inverting so syntax colors keep their hue families. */
+html {
+  filter: invert(1) hue-rotate(180deg) contrast(1.22);
+  background-color: #1c1c1c;
+}
+
+/* Cancel the page filter on photographic and video content. */
+img, video {
+  filter: contrast(0.819672) hue-rotate(180deg) invert(1);
+}
+
+/* The page filter turns this near-black surface into white. */
+.sheet[data-sheet],
+.sheet[data-sheet] > .sheet-head {
+  background-color: #121212 !important;
+}
